@@ -1,0 +1,39 @@
+#first program
+#compound interest calculator
+
+princple = 0
+rate = 0
+time = 0
+nf  = 0
+
+#im going to be using while loop since this is much easier to use
+#TAKING THE USER INPUT FOR THE PRINCIPLE AMOUNT
+while princple<=0:
+    princple = int(input("please enter the principle amount u have paid  :"))
+    if princple<=0:
+        print("PRINCIPLE AMOUNT CANNOT BE LESS THAN or EQUAL TO ZERO ")
+
+#rate of interest
+while rate<=0:
+    rate = int(input("please enter the rate of interest :"))
+    if rate<=0:
+        print("RATE OF INTEREST CANNOT BE LESS THAN or EQUAL TO ZERO ")
+ #time
+while time <=0:
+    time  = int(input("please enter duration in years :"))
+    if time <=0:
+        print("THE DURATION CANNOT BE LESS THAN 0 YEARS  :")
+
+    # time
+while nf <= 0:
+
+   nf = int(input("please enter the compounding frequency set by bank/investmentplan") )
+
+   if nf <=0:
+        print("compounding frequency cannot be less than or equal to zero  ")
+
+#formula for finding compound interest: A = P(1 + r/100n)^(nt)
+
+
+total = princple * pow((1 + (rate / (100 * nf))), (nf * time))
+print(f"THE TOTAL AMOUNT RECEIVED : Rs{total:.2f}")
